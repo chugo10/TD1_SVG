@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configurer ta veste</title>
+
+<link rel="stylesheet" href="configurateur2.css">
+<link rel="stylesheet" href="mirror-theme.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jscolor/2.0.4/jscolor.js"></script>
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="left">
+        <a href="index.html" class="back-btn">←</a>
+    </div>
+
+    <div class="center">
+        <div class="logo">MIRROR</div>
+    </div>
+
+    <div class="right">
+        <button class="save-btn">Sauvegarder</button>
+        <button class="add-cart-btn">Ajouter au panier</button>
+    </div>
+
+</header>
+<main class="config-layout">
+
+    <!-- VISUEL -->
+    <div id="container">
+
+        <img id="background-image" src="chemise.jpg">
+
+        <!-- ZONE 1 -->
+        <svg id="product-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+            <g id="zone-1">
+                <path d="M0 148.05s17.8-14.24 54.82-8.54c23.49-17.8 25.63-26.34 83.3-42l39.16-26.34 101.1 87.57 10.68-13.53 21.36 61.23 23.49 93.26 30.61 224.26-257.72 17.8-2.14 14.95 161.61-9.97 98.25-2.14 12.1 159.48 6.41 122.45v118.89l-69.06 7.12s-123.88 12.1-162.32 5.7l31.33 69.06s67.63 49.12 226.4 20.65c10.68 2.14 93.26-4.27 69.06-61.94v-53.4l-56.96 9.26s1.42-84.72-3.56-91.13-2.85-91.13-2.85-91.13L398.7 546.03l60.52 4.27-2.14-13.87s8.54-8.2-59.09-7.49c-8.54-46.28-17.8-133.85-17.8-133.85l-11.39-87.57-47.7-178.7 7.83-13.53-4.98-12.1-12.1 5.7.71-5.7L183.68 0l-39.16 49.81S14.24 129.54 0 148.05"
+                      stroke="#000" fill="#ff7f00" />
+            </g>
+        </svg>
+
+        <!-- ZONE 2 -->
+        <svg id="product-svg1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+            <g id="zone-2">
+                <path d="M0 18.22s45.2-40.99 149.26 0v22.07S69.37-7.01 0 40.29c1.05-15.77 0-22.07 0-22.07M544.47 5.61l-30.48 5.25v15.77l30.48-6.48zM529.07 425.67c17.19-11.93 67.95-.68 67.95-.68l-7.36-71.47c-27.33-14.72-60.44 0-60.44 0l-.16 72.15ZM196.55 392.41l37.06 74.56s-1.32 15.38-116.94 45.56c-6.31-9.76-7.36-11.86-8.41-38.14s-16.82-21.93-16.82-21.93-38.89-76.88-49.4-151.51l53.61 129.28 100.91-37.84Z"
+                      stroke="#000" fill="#ff7f00" />
+            </g>
+        </svg>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <aside class="controls">
+
+        <h3>Zones</h3>
+        <div class="zones">
+            <button data-zone="1">Zone 1</button>
+            <button data-zone="2">Zone 2</button>
+        </div>
+
+        <h3>Couleurs</h3>
+        <div class="colors">
+            <div class="color" data-hex="#ff0000" style="background:#ff0000"></div>
+            <div class="color" data-hex="#00ff00" style="background:#00ff00"></div>
+            <div class="color" data-hex="#0000ff" style="background:#0000ff"></div>
+        </div>
+        <input class="jscolor {onFineChange:'changeColor(this)'}" value="ff7f00">
+
+    </aside>
+
+</main>
+
+<script src="configurateur.js"></script>
+</body>
+</html>
